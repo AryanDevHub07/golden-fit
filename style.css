@@ -878,3 +878,70 @@ footer {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* LIGHT MODE */
+body.light-mode {
+    background: #f5f5f5;
+    color: #222222;
+}
+
+body.light-mode header {
+    background: #ffffff;
+}
+
+body.light-mode section {
+    background-color: #ffffff;
+}
+
+body.light-mode p,
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode h3 {
+    color: #222222;
+}
+ #themeBtn {
+    background: #d4af37;
+    color: #111;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#themeBtn:hover {
+    background: #f5d76e;
+    transform: translateY(-2px);
+}
+/* MEMBERSHIP CALCULATOR */
+
+#calculator {
+    background: #111;
+    padding: 40px 20px;
+    text-align: center;
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+    max-width: 600px;
+    margin: 50px auto;
+}
+
+#calculator h2 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+#membershipPlan {
+    padding: 12px 20px;
+    margin: 20px;
+    background: #222;
+    color: white;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#totalPrice {
+    color: #d4af37;
+    margin-top: 15px;
+} 
