@@ -28,7 +28,16 @@ themeButton.addEventListener("click", function () {
 });
 const membershipPlan = document.getElementById("membershipPlan");
 const totalPrice = document.getElementById("totalPrice");
+const durationText = document.getElementById("durationText");
 
 membershipPlan.addEventListener("change", function () {
     totalPrice.textContent = "Total: ₹" + membershipPlan.value;
-});
+
+    if (membershipPlan.value === "999") {
+        durationText.textContent = "1 month";
+    } else if (membershipPlan.value === "2499") {
+        durationText.textContent = "3 months";
+    } else {
+        durationText.textContent = "12 months";
+    }
+}); 
