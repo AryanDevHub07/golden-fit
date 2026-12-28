@@ -10,7 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="mainBody"></body>
 
     <header>
         <p class="logo">GOLDEN FIT</p>
@@ -23,6 +23,7 @@
             <a href="#plans">Plans</a>
             <a href="#contact">Contact</a>
         </nav>
+        <button id="themeBtn">☀️ Light Mode</button>
     </header>
 
     <main>
@@ -30,7 +31,7 @@
         <p class="hero-eyebrow">THE STANDARD OF STRENGTH</p>
         <h1>BUILD YOUR STRENGTH</h1>
         <p>Train Hard. Stay Strong. Be Unstoppable.</p>
-        <a href="#plans" class="btn">JOIN NOW</a>
+     <a href="#plans" class="btn" id="joinBtn">JOIN NOW</a>
     </section>
 
     <section id="about">
@@ -339,5 +340,19 @@
             });
         });
     </script>
+     <section id="calculator"> 
+        <h2>Membership Calculator</h2>
+        <p>Choose your membership plan.</p>
+
+        <select id="membershipPlan">
+            <option value="999">Monthly - ₹999</option>
+            <option value="2499">Quarterly - ₹2499</option>
+            <option value="8999">Yearly - ₹8999</option>
+        </select>
+
+        <h3 id="totalPrice">Total: ₹999</h3>
+    </section>
+
+    <script src="script.js"></script>
 </body>
 </html>
